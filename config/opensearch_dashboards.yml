@@ -426,3 +426,26 @@
 # @experimental Set the value to true to enable context provider
 # contextProvider:
 #   enabled: true
+
+# Custom Configuration - Added by user
+opensearch.ignoreVersionMismatch: true
+opensearch.hosts: ["http://localhost:9200"]
+opensearch.ssl.verificationMode: none
+opensearch.username: "admin"
+opensearch.password: "Welcomeuser@123"
+opensearchDashboards.branding.useExpandedHeader: false
+data_source.enabled: true
+data_source.ssl.verificationMode: none
+workspace.enabled: true
+data.savedQueriesNewUI.enabled: true
+data_importer.enabled: true
+explore.enabled: true
+explore.discoverTraces.enabled: true
+explore.discoverMetrics.enabled: true
+opensearchDashboards.keyboardShortcuts.enabled: true
+datasetManagement.enabled: true
+
+uiSettings:
+  overrides:
+    "home:useNewHomePage": true
+    "query:enhancements:enabled": true

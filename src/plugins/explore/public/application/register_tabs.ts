@@ -72,7 +72,7 @@ export const registerBuiltInTabs = (
       label:
         registryFlavor === ExploreFlavor.Traces
           ? i18n.translate('explore.logsTab.spansLabel', {
-              defaultMessage: 'Spans',
+              defaultMessage: 'Traces',
             })
           : i18n.translate('explore.logsTab.logsLabel', {
               defaultMessage: 'Logs',
